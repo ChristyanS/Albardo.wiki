@@ -1,4 +1,4 @@
-Welcome to the survival-shooter wiki!
+Welcome to the Albardo wiki!
 This is intended to be an instruction manual.
 
 If you want to contribute to the game, don't forget to read the [repository architecture overview](https://github.com/ChristyanS/survival-shooter/wiki/Repository-architecture-overview) first! They contain a lot of important things you should know before you make your first contribution.
